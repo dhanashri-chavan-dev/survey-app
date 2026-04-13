@@ -32,3 +32,24 @@ The application simulates a kiosk-based survey system where customers can provid
 ---
 
 ## 📂 Project Structure
+src/
+├── components/
+│ ├── Welcome.jsx
+│ ├── Question.jsx
+│ ├── ThankYou.jsx
+│
+├── data/
+│ └── questions.js
+│
+├── App.jsx
+└── main.jsx
+
+
+
+---
+
+## ▶️ How to Run the Project
+
+```bash
+npm install
+npm run dev    
